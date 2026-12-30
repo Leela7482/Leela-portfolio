@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="24" x2="558" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24204A"/>
+      <stop offset="1" stop-color="#10152D"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="112" y1="121" x2="475" y2="539" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4A8FF"/>
+      <stop offset="1" stop-color="#7357D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" rx="36" fill="url(#bg)"/>
+  <circle cx="305" cy="294" r="177" fill="#9275F5" fill-opacity=".08"/>
+  <circle cx="305" cy="294" r="142" stroke="#AE98FF" stroke-opacity=".24"/>
+  <circle cx="305" cy="294" r="116" fill="url(#orb)" fill-opacity=".2"/>
+  <path d="M305 213c-39 0-70 31-70 70s31 70 70 70 70-31 70-70-31-70-70-70Z" fill="url(#orb)" fill-opacity=".8"/>
+  <path d="M172 515c18-75 68-112 133-112s115 37 133 112" stroke="url(#orb)" stroke-width="36" stroke-linecap="round" stroke-opacity=".8"/>
+  <text x="300" y="644" fill="#E9E3FF" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" letter-spacing="5">LEELA.DEV</text>
+</svg>

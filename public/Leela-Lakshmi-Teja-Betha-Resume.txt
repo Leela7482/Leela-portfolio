@@ -1,0 +1,52 @@
+LEELA LAKSHMI TEJA BETHA
+AI & Machine Learning Student | Aspiring AI Engineer
+Andhra Pradesh, India
+bethaleelalakshmiteja@gmail.com
+GitHub: https://github.com/Leela7482
+LinkedIn: https://www.linkedin.com/in/leela-lakshmi-teja-betha-155985379
+
+PROFILE
+Artificial Intelligence and Machine Learning student interested in developing practical applications using AI, Python, computer vision, and emerging technologies.
+
+TECHNICAL SKILLS
+Programming: Python, C, Java
+AI and Computer Vision: Machine Learning, YOLOv8, OpenCV
+Tools and Technologies: Git, GitHub, Linux, Flask, MongoDB
+Electronics: Arduino, Embedded Systems, Circuit Designing
+
+PROJECTS
+AI Road Damage Detection Using YOLOv8
+AI-powered road damage detection using computer vision to identify potholes and cracks.
+Technologies: Python, YOLOv8, OpenCV, Flask, HTML, CSS, JavaScript, MongoDB
+
+SmartWaste AI
+AI-based waste classification from uploaded images to support waste segregation.
+Technologies: Python, AI, Deep Learning, Computer Vision
+
+MailMind AI
+Email priority and action assistant that organizes emails into Urgent, Reply Now, Read Later, and Ignore categories.
+Technologies: Python, Flask, MongoDB, AI, React
+
+Automatic Smart Escalator
+Embedded systems project using sensors to detect human presence and control escalator operation.
+Technologies: Arduino, IR Sensors, Embedded C, Relay Module, DC Motor
+
+EXPERIENCE
+AI/ML Intern — IIT Tirupati Technical Innovation Hub
+May 2026 – June 2026
+Worked on an AI-based road damage detection project using YOLOv8; explored computer vision techniques for identifying potholes and road crack categories.
+
+Technical Hub
+May 2025 – December 2025
+Gained learning experience in Linux and embedded systems.
+
+EDUCATION
+B.Tech — Artificial Intelligence and Machine Learning
+Kakinada Institute of Engineering and Technology
+Current score: 7.9
+
+Diploma
+Completed in 2025 | Score: 85%
+
+Class X — Andhra Pradesh Board
+Completed in 2022 | Score: 76%
