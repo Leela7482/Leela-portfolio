@@ -18,6 +18,21 @@ npm run build
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+
+The Vite base path is configured for the `leela-portfolio` repository. Push to
+`main` to build and deploy the site with GitHub Actions.
+
+1. In the GitHub repository, open **Settings** → **Pages**.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Push a change to `main`, or manually run **Deploy to GitHub Pages** from the
+   **Actions** tab.
+4. Monitor the workflow until both the build and deployment jobs succeed.
+
+The site will be available at
+`https://Leela7482.github.io/leela-portfolio/` after the first successful
+deployment.
+
 ## Personal assets and project links
 
 - Replace `public/profile-placeholder.svg` with your own portrait, or update the image in `src/App.tsx`.

@@ -31,6 +31,7 @@ import { SectionHeading } from './components/SectionHeading'
 const email = 'bethaleelalakshmiteja@gmail.com'
 const github = 'https://github.com/Leela7482'
 const linkedin = 'https://www.linkedin.com/in/leela-lakshmi-teja-betha-155985379'
+const publicAssetUrl = (asset: string) => `${import.meta.env.BASE_URL}${asset}`
 
 const projects: Project[] = [
   {
@@ -183,7 +184,7 @@ function App() {
               <a className="button button-primary" href="#projects">Explore projects <ArrowRight size={16} /></a>
               <a
                 className="button button-secondary"
-                href="/Leela-Lakshmi-Teja-Betha-Resume.pdf"
+                href={publicAssetUrl('Leela-Lakshmi-Teja-Betha-Resume.pdf')}
                 download="Leela-Lakshmi-Teja-Betha-Resume.pdf"
               >
                 Download resume <ArrowDownToLine size={16} />
@@ -203,11 +204,11 @@ function App() {
             <div className="portrait-halo" />
             <div className="portrait-frame">
               <img
-                src="/profile.jpg"
+                src={publicAssetUrl('profile.jpg')}
                 alt="Portrait of Leela Lakshmi Teja Betha"
                 onError={(event) => {
                   event.currentTarget.onerror = null
-                  event.currentTarget.src = '/profile-placeholder.svg'
+                  event.currentTarget.src = publicAssetUrl('profile-placeholder.svg')
                   event.currentTarget.alt = 'Abstract portrait placeholder for Leela Lakshmi Teja Betha'
                 }}
               />
