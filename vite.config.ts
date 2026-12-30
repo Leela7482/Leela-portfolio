@@ -2,6 +2,6 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: '/leela-portfolio/',
+  base: '/Leela-portfolio/',
   plugins: [react()],
 })
